@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+}
+
+.holder {
+    position: relative;
+}
+
+.box {
+    position: relative;
+    width: 380px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.box h2 {
+    color: #fff;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.inputBox {
+    position: relative;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.inputBox input {
+    width: 100%;
+    padding: 10px 30px 10px 5px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+    outline: none;
+    font-size: 16px;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.inputBox span {
+    position: absolute;
+    left: 5px;
+    top: 10px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.3s ease all;
+}
+
+.inputBox i {
+    position: absolute;
+    right: 5px;
+    top: 12px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 15px;
+}
+
+.inputBox input:focus ~ span,
+.inputBox input:valid ~ span {
+    top: -18px;
+    left: 0;
+    font-size: 12px;
+    color: #7f9cf5;
+}
+
+.inputBox input:focus,
+.inputBox input:valid {
+    border-bottom: 2px solid #7f9cf5;
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.links a {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: #7f9cf5;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #7f9cf5, #4c63d2);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(79, 99, 210, 0.4);
+}
+
+input[type="submit"]:active {
+    transform: translateY(0);
+}   
